@@ -1,0 +1,89 @@
+.main {
+  height: 100vh;
+  padding: 3vh 10vh 3vh 10vh;
+}
+
+#products {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0px 20px 0px 20px;
+  align-items: center;
+  justify-content: center;
+}
+
+h4 {
+  font-family: "Sansita Swashed", system-ui;
+  font-weight: bolder;
+  font-size: 64px;
+  justify-self: center;
+  margin-top: 30px;
+}
+
+.card {
+  width: 360px;
+  height: 411px;
+  position: relative;
+  margin: 10px;
+  color: white;
+}
+
+.card #background {
+  width: 360px;
+  height: 420px;
+  object-fit: cover;
+  background-color: black;
+  border-radius: 8px;
+}
+
+.card #content {
+  position: absolute;
+  z-index: 5;
+  object-fit: cover;
+}
+
+#info {
+  position: absolute;
+  z-index: 10;
+  top: 270px;
+  left: 20px;
+  white-space: pre-line;
+}
+
+#info #price {
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  font-size: 24px;
+}
+
+#info #name {
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  font-size: 23px;
+}
+
+#choice {
+  position: absolute;
+  z-index: 10;
+  top: 285px;
+  left: 270px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+#choice #icon {
+  border-style: none;
+  background-color: transparent;
+  cursor: pointer;
+}
+
+#choice #add {
+  color: white;
+  background-color: #933c24;
+  width: 71px;
+  height: 49px;
+  border-style: none;
+  font-size: 24px;
+  border-radius: 4px;
+  cursor: pointer;
+}

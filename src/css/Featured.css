@@ -1,0 +1,22 @@
+#text {
+  font-family: "Sansita Swashed", system-ui;
+  font-weight: 400;
+  font-size: 64px;
+  justify-self: center;
+}
+
+#treats {
+  display: flex;
+  gap: 50px;
+  margin: auto;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+#detail {
+  font-family: "Inter", sans-serif;
+  font-weight: bolder;
+  font-size: 32px;
+  display: flex;
+  justify-content: space-between;
+}

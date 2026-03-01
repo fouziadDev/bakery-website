@@ -1,0 +1,51 @@
+.aboutUs {
+  justify-self: center;
+  align-self: center;
+  height: 50vh;
+  width: 100%;
+  margin-top: 15%;
+  margin-bottom: 10%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-image: url("../assets/AboutUs.png");
+  background-size: cover;
+  background-position: center;
+}
+
+.information {
+  display: flex;
+  flex-direction: column;
+  margin-left: 40%;
+  margin-right: 40%;
+  align-items: center;
+}
+
+#big {
+  font-family: "Sansita Swashed", system-ui;
+  font-weight: 400;
+  font-size: 48px;
+  color: white;
+}
+
+#smallText {
+  color: #b9b9b9;
+  font-family: "Inter", sans-serif;
+  font-weight: 200;
+  font-size: 15px;
+  margin-bottom: 60px;
+}
+
+#readMore {
+  margin-bottom: 30px;
+  width: 195px;
+  height: 63px;
+  font-family: "Inter", sans-serif;
+  font-weight: 200;
+  font-size: 24px;
+  background: #933c24;
+  border-style: none;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}

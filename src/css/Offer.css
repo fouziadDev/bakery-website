@@ -1,0 +1,46 @@
+#banner {
+  justify-self: center;
+  align-self: center;
+  height: 50vh;
+  width: 100%;
+  margin-top: 15%;
+  margin-bottom: 10%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-image: url("../assets/banner.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+#textOne {
+  font-family: "Sansita Swashed", system-ui;
+  font-size: 48px;
+  color: #933c24;
+  margin-top: -20px;
+}
+
+#textTwo {
+  font-family: "Inter", sans-serif;
+  font-size: 24;
+  font-weight: lighter;
+  color: #5d5d5d;
+  justify-self: center;
+  margin-top: -10px;
+}
+
+#learnMore2 {
+  font-family: "Inter", sans-serif;
+  font-size: 24px;
+  width: 202px;
+  height: 63px;
+  color: #f9f6f1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #933c24;
+  border-style: none;
+  border-radius: 10px;
+  margin-top: 30px;
+  cursor: pointer;
+}
